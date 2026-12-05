@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Tablet Tales — Johnny Builds to Mars</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><span>TABLET TALES</span></div>
+      <div class="read-progress"><span id="pageNumber">01</span><span class="progress-track"><i id="progressFill"></i></span><span>05</span></div>
+      <button class="sound-button" id="soundToggle" aria-label="Toggle sound">♫ <span>Sound on</span></button>
+    </header>
+
+    <section class="book-stage" aria-label="Interactive storybook">
+      <div class="book-shadow"></div>
+      <div class="book-page" id="storyPage">
+        <div class="scene" id="scene" aria-live="polite"></div>
+        <div class="page-number" id="visiblePageNumber">1 / 5</div>
+        <div class="page-copy">
+          <div class="eyebrow"><span id="chapterLabel">THE BIG IDEA</span><span id="pageDots"></span></div>
+          <h1 id="storyTitle">Johnny Builds to <em>Mars</em></h1>
+          <p id="storyText">Tap the twinkle. That bright red dot has a big secret!</p>
+          <div class="interaction-hint" id="interactionHint"><span>✦</span><span id="hintText">Tap anything that sparkles!</span></div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="story-controls" aria-label="Story navigation">
+      <button class="nav-arrow" id="prevButton" aria-label="Previous page">←</button>
+      <div class="page-caption"><span id="caption">Look up!</span><span class="swipe-note">Swipe or tap the arrows</span></div>
+      <button class="nav-arrow next" id="nextButton" aria-label="Next page">→</button>
+    </nav>
+
+    <footer class="footer-note"><span>AN INTERACTIVE STORYBOOK</span><span>Made for curious minds <b>♥</b></span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
